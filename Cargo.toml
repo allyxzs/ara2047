@@ -1,0 +1,18 @@
+[package]
+name = "ara2047"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 2047 AI Safety Checklist Builder — local-first, trilingual EN/PT/ES, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara2047"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara2047"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
