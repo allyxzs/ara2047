@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+<rect width="760" height="340" fill="#07090f"/>
+<text x="24" y="34" font-size="20" font-weight="bold" fill="#f3f6fb">ARA 2047 · AI Safety Checklist Builder — demo scores</text>
+<text x="24" y="72" font-size="15" fill="#e5ebf5">Data Review</text><rect x="230" y="56" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="56" width="358" height="20" rx="6" fill="#fbbf24"/><text x="682" y="72" font-size="15" font-weight="bold" fill="#fbbf24">81.4</text>
+<text x="24" y="116" font-size="15" fill="#e5ebf5">Red Team</text><rect x="230" y="100" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="100" width="353" height="20" rx="6" fill="#fbbf24"/><text x="682" y="116" font-size="15" font-weight="bold" fill="#fbbf24">80.3</text>
+<text x="24" y="160" font-size="15" fill="#e5ebf5">Access Control</text><rect x="230" y="144" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="144" width="395" height="20" rx="6" fill="#fbbf24"/><text x="682" y="160" font-size="15" font-weight="bold" fill="#fbbf24">89.7</text>
+<text x="24" y="204" font-size="15" fill="#e5ebf5">Incident Plan</text><rect x="230" y="188" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="188" width="296" height="20" rx="6" fill="#fbbf24"/><text x="682" y="204" font-size="15" font-weight="bold" fill="#fbbf24">67.2</text>
+<text x="24" y="248" font-size="15" fill="#e5ebf5">Model Card</text><rect x="230" y="232" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="232" width="331" height="20" rx="6" fill="#fbbf24"/><text x="682" y="248" font-size="15" font-weight="bold" fill="#fbbf24">75.2</text>
+<text x="24" y="292" font-size="15" fill="#e5ebf5">Rollback Drill</text><rect x="230" y="276" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="276" width="349" height="20" rx="6" fill="#fbbf24"/><text x="682" y="292" font-size="15" font-weight="bold" fill="#fbbf24">79.3</text>
+</svg>
