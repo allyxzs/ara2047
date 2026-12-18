@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "Data Review",
+      "coverage": 92,
+      "evidence": 88,
+      "testing": 76,
+      "monitoring": 64
+    },
+    {
+      "name": "Red Team",
+      "coverage": 84,
+      "evidence": 79,
+      "testing": 95,
+      "monitoring": 58
+    },
+    {
+      "name": "Access Control",
+      "coverage": 96,
+      "evidence": 91,
+      "testing": 83,
+      "monitoring": 87
+    }
+  ]
+}
